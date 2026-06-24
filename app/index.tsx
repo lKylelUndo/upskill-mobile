@@ -1,11 +1,14 @@
-import { Text, View } from "react-native";
+import { Button, ScrollView, Text, TextInput, View } from "react-native";
 
 export default function Index() {
   return (
-    <View>
-      <Text className="text-3xl text-red-500 font-bold">
-        Edit app/index.tsx to edit this screen.
-      </Text>
-    </View>
+    <ScrollView>
+      <View className="p-6 mt-40 gap-y-4">
+        <Text className="text-4xl font-bold">Login</Text>
+        <TextInput className="border text-xl rounded-lg">Email</TextInput>
+        <TextInput className="border text-xl rounded-lg">Password</TextInput>
+        <Button title="Login" />
+      </View>
+    </ScrollView>
   );
 }
